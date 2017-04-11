@@ -48,7 +48,7 @@ Fedora is a cutting edge Linux version, latest everything but less stable. Somew
 
 Debian is a nice stable version, but not up to date and not exciting.
 
-Ubuntu is cutting edge with lots of bells and whistles.
+Ubuntu is cutting edge with lots of bells and whistles. Less emphasis on stability.
 
 FreeBSD, openBSD, NetBSD. Very hands-off with support, for experts only. OSX uses BSD.
 ---------
