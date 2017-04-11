@@ -3,3 +3,62 @@
 ## This is a place for code, notes, releases etc. for the **ITC136** class at SCC.
 
 ![](http://apprize.info/linux/pic.jpg)
+
+Linux commands for:
+
+who: whoami
+where: pwd (print working directory)
+what: ls (list)
+navigation: cd (change directory)
+
+----------
+
+general hierarchy of a computer:
+______________
+Hardware
+OS -> kernel
+Apps
+User interface
+
+System calls/libraries
+
+Kernel, the core of the OS, controls:
+CPU time
+memory allocation
+processes
+additional resources such as ports, etc.
+-Kernel is a prime target for security threats. 
+
+Linux uses a monolithic kernel. A Monolithic kernel is an OS architecture where the entire operating system (which includes the device drivers, file system, and the application IPC) is working in kernel space.
+
+----------
+
+UNIX - created by Bell labs, which as a monopoly was not allowed to copyright UNIX. They collaborated with Berkeley among other organizations on UNIX. When Bell Labs was broken up, it put a hefty copyright on UNIX, preventing it from being free anymore. Berkeley rewrote something to replace UNIX, called BSD. Though similar, BSD kernel is not the same as the Linux kernel.
+
+---------
+
+Many different types of Linux OS. We're using Ubuntu, designed to be easy to install and use. Derived from a different type of Linux, called Debian, whose ethos is "militantly free tech support."
+
+Ubuntu is owned by Canonical. You can buy licenses for it.
+
+---------
+Red Hat - another type of Linux, used on many large servers these days. Paid service, and stable. Likewise for Centos.
+
+Fedora is a cutting edge Linux version, latest everything but less stable. Somewhat similar to Ubuntu in these respects.
+
+Debian is a nice stable version, but not up to date and not exciting.
+
+Ubuntu is cutting edge with lots of bells and whistles.
+
+FreeBSD, openBSD, NetBSD. Very hands-off with support, for experts only. OSX uses BSD.
+---------
+When installing something on a Linux OS, your installation shifts with repositories of things to install, using package managers such as Zypper, Apt-Get and Yum. 
+
+1. Zypper - works with Suse, OpenSuse
+1. *Apt-Get - works with Debian and Ubuntu*
+1. Yum - works with Red Hat, Fedora and Centos 
+
+Ubuntu uses RPM packaging for downloads.
+------
+A properly configured Linux server is more secure than a Windows server. This is because it's tiny without much installed, so there's less to target.
+---------
