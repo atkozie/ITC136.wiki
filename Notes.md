@@ -1,4 +1,4 @@
-# ITC136: Intro to Linux
+# ITC136: Intro to Linux Notes
 
 ## This is a place for code, notes, releases etc. for the **ITC136** class at SCC.
 
