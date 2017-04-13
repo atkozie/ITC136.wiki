@@ -62,3 +62,23 @@ Ubuntu uses RPM packaging for downloads.
 ------
 A properly configured Linux server is more secure than a Windows server. This is because it's tiny without much installed, so there's less to target.
 ---------
+[Ubuntu user environments](https://renewablepcs.wordpress.com/about-linux/kde-gnome-or-xfce/)
+
+For instance, *Gnome* essentially reproduces the Windows registry.
+*Rat Poison* - a mouseless interface
+-------
+
+*Installing Ubuntu and a user environment*
+
+Open the Hyper-V and the virtual machine we made
+Search for and open Terminal
+command sudo su to run at root in terminal, enter pw when prompted
+command whoami confirms that you're operating as user root
+to run an update, command apt-get update
+to install, command apt-get install
+apt-get install kde-baseapps = installs kde user environment
+
+sudo stands for 'superuser do'
+
+To remove: apt-get remove kubuntu-desktop
+
