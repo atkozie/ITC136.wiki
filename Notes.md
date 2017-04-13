@@ -81,4 +81,9 @@ apt-get install kde-baseapps = installs kde user environment
 sudo stands for 'superuser do'
 
 To remove: apt-get remove kubuntu-desktop
+------
+Installing packages on Linux: sudo apt-get update first, and then sudo apt-get install [whatever you're after]
+Removing packages: apt-get remove [package to remove]
+You can search for a package name using apt-cache search [keyword]
+For instance, apt-cache search pdf would return all the packages that involved PDFs
 
