@@ -102,7 +102,7 @@ Summary of MIT license: _a short license for software, which allows others to us
 
 ### The full text of the MIT license:
 
-_Copyright (c) [year] [fullname]_
+_Copyright (c) 2017 Adam Kozie_
 
 _Permission is hereby granted, free of charge, to any person obtaining a copy_
 _of this software and associated documentation files (the "Software"), to deal_
