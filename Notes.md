@@ -122,4 +122,5 @@ _LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,_
 _OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE_
 _SOFTWARE._
 
+To license a piece of work, a license.txt file or similar might be included into the release, put on a server for a website, etc. and made visible to the public.
 --------
