@@ -87,3 +87,9 @@ Removing packages: apt-get remove [package to remove]
 You can search for a package name using apt-cache search [keyword]
 For instance, apt-cache search pdf would return all the packages that involved PDFs
 
+----------
+## Licenses
+
+GNU GPL - [here](https://tldrlegal.com/license/gnu-general-public-license-v3-(gpl-3)) is a human-readable version.
+
+[Creative Commons License](https://en.wikipedia.org/wiki/Creative_Commons_license) - more commonly used for audio or video. Must include attribution. Artistic, not technical license, but relevant to technical work when artistic elements are included in a website, for example.
