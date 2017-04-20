@@ -42,6 +42,9 @@ whereis libreoffice: shows the path of the binary and other parts of the app.
 man more: man stands for manual. Takes you to the man page, where usable terminal calibration commands are listed.
 
 in results, you can search with a forward slash. Example: /terminal searches for terminal, it will be highlighted.
+
+ls /: will show all the files in the root directory.
+ls -l: will show all the top level file folders
 ----------
 
 general hierarchy of a computer:
@@ -160,3 +163,6 @@ In Unix, everything is a file. Communication between apps/files happens through 
 Swap refers an alt process to a part of the hard drive that's set aside for memory usage. 
 
 Processes starting other processes is referred to as bootstrapping
+
+CD Desktop/ - change directories to the desktop
+echo "test" >> test.text: this will echo the word "test", and then redirect it with the >> symbols into a text file called "test.text", which is created in the working directory (in this case on the desktop).
