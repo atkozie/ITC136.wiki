@@ -4,13 +4,40 @@
 
 ![](http://apprize.info/linux/pic.jpg)
 
-Linux commands for:
+-----------
+
+### Linux commands:
 
 who: whoami
 where: pwd (print working directory)
 what: ls (list)
+
 navigation: cd (change directory)
 
+ps: process - displays all program processes running, such as Firefox etc.
+ps aux: shows all the processes running
+ps aux | more: shows all the processes running, and much more info:
+   PID = process ID
+   CPU - percentage of processor the process is using
+   TTY - if outputting to a console it will have a TTY associated with it
+   START = start time, in UNIX
+   COMMAND - the command that initiated the process
+top: lists processes by their load on the CPU, with other info
+
+ps aux | grep firefox: will search in the processes for firefox
+kill 2083: will kill process with PID of 2083
+
+more: command for paging through results one screenful at a time, with spacebar.
+
+ctrl-c: press this to end a task, or simply pressing q
+up arrow will bring up the last command entered
+
+lsof: list of open files
+lsof | more
+
+man more: man stands for manual. Takes you to the man page, where usable terminal calibration commands are listed.
+
+in results, you can search with a forward slash. Example: /terminal searches for terminal, it will be highlighted.
 ----------
 
 general hierarchy of a computer:
@@ -124,3 +151,8 @@ _SOFTWARE._
 
 To license a piece of work, a license.txt file or similar might be included into the release, put on a server for a website, etc. and made visible to the public.
 --------
+
+In Unix, everything is a file. Communication between apps/files happens through text. 
+Swap refers an alt process to a part of the hard drive that's set aside for memory usage. 
+
+Processes starting other processes is referred to as bootstrapping
