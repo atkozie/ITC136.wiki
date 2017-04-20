@@ -6,7 +6,7 @@
 
 -----------
 
-### Linux commands:
+### Terminal commands:
 
 who: whoami
 where: pwd (print working directory)
@@ -34,6 +34,10 @@ up arrow will bring up the last command entered
 
 lsof: list of open files
 lsof | more
+
+To launch a program:
+whereis libreoffice: shows the path of the binary and other parts of the app.
+/usr/bin/libreoffice: will start the libreoffice program. This is the binary path that is needed.
 
 man more: man stands for manual. Takes you to the man page, where usable terminal calibration commands are listed.
 
