@@ -8,43 +8,46 @@
 
 ### Terminal commands:
 
-who: whoami
-where: pwd (print working directory)
-what: ls (list)
+who: **whoami**
+where: **pwd** (print working directory)
+what: **ls** (list)
 
-navigation: cd (change directory)
+navigation: **cd** (change directory)
 
-ps: process - displays all program processes running, such as Firefox etc.
-ps aux: shows all the processes running
-ps aux | more: shows all the processes running, and much more info:
+**ps**: process - displays all program processes running, such as Firefox etc.
+**ps aux**: shows all the processes running
+**ps aux | more**: shows all the processes running, and much more info:
    PID = process ID
    CPU - percentage of processor the process is using
    TTY - if outputting to a console it will have a TTY associated with it
    START = start time, in UNIX
    COMMAND - the command that initiated the process
-top: lists processes by their load on the CPU, with other info
+**top**: lists processes by their load on the CPU, with other info
 
-ps aux | grep firefox: will search in the processes for firefox
-kill 2083: will kill process with PID of 2083
+**ps aux | grep firefox**: will search in the processes for firefox
+**kill 2083**: will kill process with PID of 2083
 
-more: command for paging through results one screenful at a time, with spacebar.
+**more**: command for paging through results one screenful at a time, with spacebar.
 
-ctrl-c: press this to end a task, or simply pressing q
-up arrow will bring up the last command entered
+**ctrl-c**: press this to end a task, or simply pressing q
+**[up arrow]** will bring up the last command entered
 
-lsof: list of open files
-lsof | more
+**lsof**: list of open files
+**lsof | more**
 
 To launch a program:
-whereis libreoffice: shows the path of the binary and other parts of the app.
-/usr/bin/libreoffice: will start the libreoffice program. This is the binary path that is needed.
+**whereis libreoffice**: shows the path of the binary and other parts of the app.
+**/usr/bin/libreoffice**: will start the libreoffice program. This is the binary path that is needed.
 
-man more: man stands for manual. Takes you to the man page, where usable terminal calibration commands are listed.
+**man more**: man stands for _manual_. Takes you to the man page, where usable terminal calibration commands are listed.
 
-in results, you can search with a forward slash. Example: /terminal searches for terminal, it will be highlighted.
+in results, you can search with a **[forward slash]**. Example: **/terminal** searches for terminal, it will be highlighted.
 
-ls /: will show all the files in the root directory.
-ls -l: will show all the top level file folders
+**ls /**: will show all the files in the root directory.
+**ls -l**: will show all the top level file folders
+
+**sudo** = superuser do
+**sudo su** - command that gets to a root prompt
 ----------
 
 general hierarchy of a computer:
@@ -166,3 +169,22 @@ Processes starting other processes is referred to as bootstrapping
 
 CD Desktop/ - change directories to the desktop
 echo "test" >> test.text: this will echo the word "test", and then redirect it with the >> symbols into a text file called "test.text", which is created in the working directory (in this case on the desktop).
+
+-------------
+## Week 4 Notes
+------------
+**SCP** - Secure Copy Protocol, similar to SFTP (secure file transfer protocol), securely encrypted, constant pipeline from server, etc. to your computer. Easy on Linux.
+
+**SShd** = SSH, run on a service, or the SSh daemon.
+a daemon is a computer program that runs as a background process, rather than being under the direct control of an interactive user.
+
+**SSH** = Secure Shell. Gets you a login shell, probably BASH, on another computer. For operating network services securely over an unsecured network.[1] The best known example application is for remote login to computer systems by users.
+
+**Perl and Python** - Interpreted scripted languages, the duct tape behind much of the internet. Perl is used for system administration, network programming, finance, bioinformatics, and other applications, such as for GUIs. It has been nicknamed "the Swiss Army chainsaw of scripting languages." Python is much more readable, however.
+
+**C vs C++** - C++ is an OOP version of C. Both are compiled languages. 
+
+**Java** is a general-purpose computer programming language that is concurrent, class-based, object-oriented, and specifically designed to have as few implementation dependencies as possible.
+
+**dpkg** - (depackage) is a package manager for Debian-based systems. It can install, remove, and build packages.
+**rpm** - is a command-line driven package management system capable of installing, uninstalling, verifying, querying, and updating computer software packages.
