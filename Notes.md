@@ -9,37 +9,62 @@
 ### Terminal commands:
 
 who: **whoami**
+
 where: **pwd** (print working directory)
+
 what: **ls** (list)
 
 navigation: **cd** (change directory)
 
 **ps**: process - displays all program processes running, such as Firefox etc.
+
 **ps aux**: shows all the processes running
+
 **ps aux | more**: shows all the processes running, and much more info:
+
    PID = process ID
+
    CPU - percentage of processor the process is using
+
    TTY - if outputting to a console it will have a TTY associated with it
+
    START = start time, in UNIX
+
    COMMAND - the command that initiated the process
+
 **top**: lists processes by their load on the CPU, with other info
 
 **ps aux | grep firefox**: will search in the processes for firefox
+
 **kill 2083**: will kill process with PID of 2083
 
 **more**: command for paging through results one screenful at a time, with spacebar.
 
 **ctrl-c**: press this to end a task, or simply pressing q
+
 **[up arrow]** will bring up the last command entered
 
 **lsof**: list of open files
+
 **lsof | more**
 
+**exit** - stop whatever it is you're doing, return to user prompt (i.e. from root prompt by sudo su etc.)
+
 To launch a program:
+
 **whereis libreoffice**: shows the path of the binary and other parts of the app.
+
 **/usr/bin/libreoffice**: will start the libreoffice program. This is the binary path that is needed.
 
 **man more**: man stands for _manual_. Takes you to the man page, where usable terminal calibration commands are listed.
+
+**apt-get install git** - installs the git program.
+
+**git** - displays all the git associated terminal commands.
+
+**git clone https://github.com/atkozie/ITC236.git** - to establish and clone the repo on your local.
+
+**git config** - sets things, for instance **git config user.name "atkozie"** - this will only work if you're in a cloned repo already, so clone and navigate to the repo on local first.
 
 in results, you can search with a **[forward slash]**. Example: **/terminal** searches for terminal, it will be highlighted.
 
