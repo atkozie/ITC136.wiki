@@ -73,6 +73,9 @@ in results, you can search with a **[forward slash]**. Example: **/terminal** se
 
 **sudo** = superuser do
 **sudo su** - command that gets to a root prompt
+
+**cd ..** - change directory, goes up a directory
+
 ----------
 
 general hierarchy of a computer:
