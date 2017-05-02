@@ -225,24 +225,32 @@ a daemon is a computer program that runs as a background process, rather than be
 
 When viewing a configuration file in terminal, pressing the **x** key is a hotkey that will delete one letter.
 
-**systemctl restart sshd** - will restart SSHD server
+**systemctl restart sshd** - will restart SSHD server. Or use **systemctl start** to start a program from command line.
 
 **systemctl status sshd** - will tell you if the server is running, etc.
 
 **q** - hitting the q key will quit a process in what's running in terminal
-
-### Configuring SSH
+-------------
+### Installing and configuring SSH
 
 _apt-get install vim_
+
 _apt-get install openssh-server_
+
 _ls -ltra_
+
 _vim sshd_config _
+
   _cp sshd_config sshd_config.orig_
+
   _vim sshd_config_
+
    _pwd_
+
    _ls -l_
  
   _diff sshd_config sshd_config.orig_
 
   _ls -ltra_
+---------
 
