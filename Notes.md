@@ -254,6 +254,9 @@ _vim sshd_config _
   _ls -ltra_
 ---------
 ### Adding Users
+
+**sudo adduser bob** - will prompt for a new password.
+
 **sudo visudo** - visudo combination of vim and sudo commands, will allow to edit a file called /etc/sudoers.tmp, which gives permissions for who gets to log in, do things, etc.
 
 in the file, root is the root user and will generally have All permissions.
@@ -262,9 +265,13 @@ user1 for example could have a list of what they are allowed to do:
 
 **user1 ALL= (root, bin, itc-136: admin, wheel) /bin/kill, /bin/systemctl**
 
-**cd /etc/**  
+**cd /etc/**  the passwd file is in the /etc folder
 
 **cat passwd | less** view the password file
 
 **cat shadow | less** the password is in this file
+
+**man -k passwd** man -k allows a search for anything in a man (manual) page. k stands for keyword. So **man -k passwd** will return all files that have passwd as a keyword in them. You can then select further:
+
+**man 5 passwd** - brings up a manual/index for the password file
 
