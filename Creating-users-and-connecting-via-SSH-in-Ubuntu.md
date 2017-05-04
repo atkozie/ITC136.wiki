@@ -17,4 +17,4 @@ You will be prompted to enter a username to login as. When entered it will want 
 ![](ITC136/enter username on SSH.png)
 
 Connected!
-![](ITC136/connect via SSH.png)
+![](https://raw.githubusercontent.com/atkozie/ITC136/master/connect%20via%20SSH.png)
