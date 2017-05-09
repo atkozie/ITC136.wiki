@@ -286,7 +286,9 @@ To get to a computer when it has a dynamic IP address that has changed, you can 
 
 difference: useradd is a component of adduser, whereas useradd will do the entire add task. You can confiugre what happens when you use the adduser command, in /etc/adduser.conf file. Get there with **vim /etc/adduser.conf**.
 
-Add a user to all the machines on your network with the **LDAP** service. Stands for Lightweight Directory Access Protocol.
+Add a user to all the machines on your network with the **LDAP** service. Stands for Lightweight Directory Access Protocol. Add user via LDAP and they become available on every machine. Likewise for removal.
 
+RFC = request for comments.
 
+IETF = [Internet Engineering Task Force](https://www.ietf.org/). They define the LDAP protocol. 
 
