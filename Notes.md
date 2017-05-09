@@ -275,3 +275,18 @@ user1 for example could have a list of what they are allowed to do:
 
 **man 5 passwd** - brings up a manual/index for the password file
 
+---------------
+##Week 6 Notes
+
+To get to a computer when it has a dynamic IP address that has changed, you can still use the DNS. 
+
+**adduser tom -c "he's really good"** - adds user with a comment.
+
+**useradd** - does not create a home directory by default. Adding **-d** to the command will do this on Kubuntu.
+
+difference: useradd is a component of adduser, whereas useradd will do the entire add task. You can confiugre what happens when you use the adduser command, in /etc/adduser.conf file. Get there with **vim /etc/adduser.conf**.
+
+Add a user to all the machines on your network with the **LDAP** service. Stands for Lightweight Directory Access Protocol.
+
+
+
