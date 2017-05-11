@@ -298,3 +298,4 @@ IETF = [Internet Engineering Task Force](https://www.ietf.org/). They define the
 
 **cd ~** is the command to get to your home folder, no matter where you are, regardless of what the directory's name is.
 
+**cd /etc/skel** - this is the directory used for cross-user actions.  
