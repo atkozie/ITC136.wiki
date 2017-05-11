@@ -292,3 +292,9 @@ RFC = request for comments.
 
 IETF = [Internet Engineering Task Force](https://www.ietf.org/). They define the LDAP protocol. 
 
+**ssh <username>@<ip address>** - to log in through SSH using the command line. **logout** to log out as this user. Linus uses cryptographic hashes to identify passwords and other info used during these connections. These hashes are in a file in/ssh folder.
+
+'vim' is the text editor installed everywhere, so it's good to know. **vim** command is used to open files
+
+**cd ~** is the command to get to your home folder, no matter where you are, regardless of what the directory's name is.
+
