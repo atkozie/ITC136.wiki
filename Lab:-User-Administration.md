@@ -16,7 +16,7 @@ Replace /bash with /nologin on these user lines in the file. Save the file. This
 
 ### Log a user out of your machine (without disabling their account... pretend they left for vacation and forgot to log out.)
 
-Use the **kill <pid>** command to log that pid out.
+The **who -u** command will display the user's pid. Use the **kill <pid>** command to log that pid/user out.
 ![](https://raw.githubusercontent.com/atkozie/ITC136/master/IMG_6823.JPG)
 
 ### Remove a user from the system along with their home dir
