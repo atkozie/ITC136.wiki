@@ -330,7 +330,9 @@ To get to the bottom half or to toggle between the two (or more if you split mul
 
 Until exiting the program fully with **:q!**, all changes will be saved in the buffer only. While in the VIM editor, you're not editing history.desktop, you're editing history.desktop.swp. This is because the file is running. 
 
-### Insert Mode - press 'i' to enter insert mode. In this mode you can type freely in the file. Press **esc** key, and then **:wq** will write the changes. **:q!** will close without writing changes. You'll then be back in command mode. **!** is a force function, so **:wq!** will write and quit no matter what, even if there are errors.
+### Insert Mode 
+
+Press 'i' to enter insert mode. In this mode you can type freely in the file. Press **esc** key, and then **:wq** will write the changes. **:q!** will close without writing changes. You'll then be back in command mode. **!** is a force function, so **:wq!** will write and quit no matter what, even if there are errors.
 
 
 
