@@ -300,6 +300,8 @@ IETF = [Internet Engineering Task Force](https://www.ietf.org/). They define the
 
 **cd /etc/skel** - this is the directory used for cross-user actions.  
 
+-------------------
+
 ### Week 6 Notes
 
 **/var/log** contains logs for just about everything. For example it will show when you've sudo'ed, etc. 
@@ -318,5 +320,17 @@ getting to a line: **:20** will take you to line 20, when in command mode.
 
 **dd** - will delete a whole line. **u** will undo this. 
 
-### Insert Mode - press 'i' to enter insert mode.
+**/sudo** will search for all instances of 'sudo' in the file.
+
+**:split** will take you into a two-file, split screen workflow display. It will default to the top half of the terminal. So for instance typing **:split ~/.bashrc** will open your bashrc file in a window above the existing window, in this case the history.desktop file.
+
+To get to the bottom half or to toggle between the two (or more if you split multiple times), command is **ctrl-ww**. 
+
+**:hide** will close the file in the window you're currently in, in a split.
+
+Until exiting the program fully with **:q!**, all changes will be saved in the buffer only. While in the VIM editor, you're not editing history.desktop, you're editing history.desktop.swp. This is because the file is running. 
+
+### Insert Mode - press 'i' to enter insert mode. In this mode you can type freely in the file. Press **esc** key, and then **:wq** will write the changes. **:q!** will close without writing changes. You'll then be back in command mode. **!** is a force function, so **:wq!** will write and quit no matter what, even if there are errors.
+
+
 
