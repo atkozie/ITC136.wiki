@@ -1,3 +1,15 @@
+## Configuring the SSH Server
+
+**apt-get install vim** will install the VIM editor if needed
+
+**apt-get install openssh-server** will install Open SSH
+
+Change directories to /etc/ssh, the **cp sshd_config sshd_config.orig** to make a copy of the config file to work from.
+  
+**vim sshd_config** to open the file in VIM. On line 52, remove the hash mark from <#PasswordAuthentication yes> to uncomment it.
+
+Restart with **systemctl restart sshd**
+
 ## Adding Users
 
 In terminal on the virtual machine, enter command **sudo adduser [new user name]** - This will create a new user. It will prompt for a new password and other info.
