@@ -306,3 +306,17 @@ IETF = [Internet Engineering Task Force](https://www.ietf.org/). They define the
 
 **lastlog** - displays all the users on the server and when they logged in.
 
+## Navigating VIM Editor
+
+**cd Desktop** -> **history >> history.desktop** -> vim **history.desktop** - this will open the history file, which shows you the last 1000 lines you've used in terminal.
+
+### Command Mode - starts with colon (:)
+
+getting to a line: **:20** will take you to line 20, when in command mode.
+
+**$** - the dollar sign key will take you to the end of a line. **0** - zero key brings you to start of line. **gg** will take you to the top of the file. **:$** takes you to the bottom.
+
+**dd** - will delete a whole line. **u** will undo this. 
+
+### Insert Mode - press 'i' to enter insert mode.
+
