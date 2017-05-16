@@ -299,3 +299,10 @@ IETF = [Internet Engineering Task Force](https://www.ietf.org/). They define the
 **cd ~** is the command to get to your home folder, no matter where you are, regardless of what the directory's name is.
 
 **cd /etc/skel** - this is the directory used for cross-user actions.  
+
+### Week 6 Notes
+
+**/var/log** contains logs for just about everything. For example it will show when you've sudo'ed, etc. 
+
+**lastlog** - displays all the users on the server and when they logged in.
+
