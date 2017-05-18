@@ -326,6 +326,8 @@ getting to a line: **:20** will take you to line 20, when in command mode.
 
 To get to the bottom half or to toggle between the two (or more if you split multiple times), command is **ctrl-ww**. 
 
+**:%s/8/eight/gc** - this is a search and replace command. It will replace all '8' instances with 'eight'. **%s** is the search and replace command, followed by it parameters. **gc** stands for global confirmation. The confirmation will prompt you to confirm each change in order. Each of these substitutions can be undone with **u**. Without the **c** it will simply make all of the substitutions.
+
 **:hide** will close the file in the window you're currently in, in a split.
 
 Until exiting the program fully with **:q!**, all changes will be saved in the buffer only. While in the VIM editor, you're not editing history.desktop, you're editing history.desktop.swp. This is because the file is running. 
@@ -336,7 +338,13 @@ Until exiting the program fully with **:q!**, all changes will be saved in the b
 
 Press 'i' to enter insert mode. In this mode you can type freely in the file. Press **esc** key, and then **:wq** will write the changes. **:q!** will close without writing changes. You'll then be back in command mode. **!** is a force function, so **:wq!** will write and quit no matter what, even if there are errors.
 
+### Paste Mode
+
+Enter paste mode with **:set paste**. This mode allows for copying and pasting with formatting intact. Then press **i** and enter to paste the text.
+
+
 --------
+
 **top** - gives you a list of processes running on your system, their process ID (PID), and useful information on those processes, like how many CPU and memory resources they're using.
 
 vi vs. vim = vi was the original editor, vim is an improved version.
