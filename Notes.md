@@ -320,7 +320,7 @@ getting to a line: **:20** will take you to line 20, when in command mode.
 
 **dd** - will delete a whole line. **u** will undo this. 
 
-**/sudo** will search for all instances of 'sudo' in the file.
+**/sudo** will search for all instances of 'sudo' in the file. **/** is the search function. **n** will take you to the next search match instance after searching.
 
 **:split** will take you into a two-file, split screen workflow display. It will default to the top half of the terminal. So for instance typing **:split ~/.bashrc** will open your bashrc file in a window above the existing window, in this case the history.desktop file.
 
@@ -330,9 +330,17 @@ To get to the bottom half or to toggle between the two (or more if you split mul
 
 Until exiting the program fully with **:q!**, all changes will be saved in the buffer only. While in the VIM editor, you're not editing history.desktop, you're editing history.desktop.swp. This is because the file is running. 
 
+**w** will write without quitting.
+
 ### Insert Mode 
 
 Press 'i' to enter insert mode. In this mode you can type freely in the file. Press **esc** key, and then **:wq** will write the changes. **:q!** will close without writing changes. You'll then be back in command mode. **!** is a force function, so **:wq!** will write and quit no matter what, even if there are errors.
 
+--------
+**top** - gives you a list of processes running on your system, their process ID (PID), and useful information on those processes, like how many CPU and memory resources they're using.
 
+vi vs. vim = vi was the original editor, vim is an improved version.
 
+*tcc -o hello hello.c** - this command tells the tiny C compiler to compile the 'hello.c' file code and output to 'hello'.
+
+**./** - means 'in this directory'. So **./hello** will run the hello file that we just made in the current directory.
