@@ -352,3 +352,24 @@ vi vs. vim = vi was the original editor, vim is an improved version.
 *tcc -o hello hello.c** - this command tells the tiny C compiler to compile the 'hello.c' file code and output to 'hello'.
 
 **./** - means 'in this directory'. So **./hello** will run the hello file that we just made in the current directory.
+
+-----------
+## Week 8 Notes
+
+### Scripting
+
+type **iamavar="look, I'm a variable!"** - this command in terminal will create a variable called iamavar. **echo $iamavar** will then echo the assigned string. 
+
+This variable only exists in the current terminal as long as it's open. **export $iamavar** 
+
+**df -h** - will tell you how much space you have used and still available on each file system. **du -h** shows the disk usage of the current directory or a specific file.
+
+**df -h | grep "/dev/sda1" | awk '{print s5}'** - this will globally find all files with the /dev/sda1 characters in them, and then print (in the terminal) the 5th column of the line with that character string from the file.
+
+**env | less** - the environment command will show all global exported variables.
+
+---------
+The shebang line = the first line of a bash script, it looked like **#!/bin/bash** in our new itc136 bash script file example.
+
+**chmod** - change mode. We changed the mode of our itc136 file with **chmod +x /usr/local/bin/itc136**. The +x means we're making it executable, rather than just read/write. 
+
