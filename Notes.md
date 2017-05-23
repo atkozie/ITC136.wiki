@@ -378,4 +378,6 @@ The shebang line = the first line of a bash script, it looked like **#!/bin/bash
 -------
 **free -m** - shows free memory and swap. **free -mh | grep Mem:** will show only free memory.
 
-We make a variable out of the terminal command **free -mh | grep Mem:**. The command to set the variable is: **memfree=$( free -mh | grep Mem: | awk '{print $7}' )**.
+We make a variable out of the terminal command **free -mh | grep Mem:**. The command to set the variable is: **memfree=$( free -mh | grep Mem: | awk '{print $7}' )**. Then **echo $memfree** will display the free memory as if the whole terminal command line was typed.
+
+**netstat** - shows all connections. **netstat | grep tcp** will show tcp connections only.
