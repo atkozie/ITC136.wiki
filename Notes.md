@@ -373,3 +373,9 @@ The shebang line = the first line of a bash script, it looked like **#!/bin/bash
 
 **chmod** - change mode. We changed the mode of our itc136 file with **chmod +x /usr/local/bin/itc136**. The +x means we're making it executable, rather than just read/write. 
 
+**echo $PATH** and then change it with **PATH="<new path>"**
+
+-------
+**free -m** - shows free memory and swap. **free -mh | grep Mem:** will show only free memory.
+
+We make a variable out of the terminal command **free -mh | grep Mem:**. The command to set the variable is: **memfree=$( free -mh | grep Mem: | awk '{print $7}' )**.
