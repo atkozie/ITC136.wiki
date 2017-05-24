@@ -276,7 +276,7 @@ user1 for example could have a list of what they are allowed to do:
 **man 5 passwd** - brings up a manual/index for the password file
 
 ---------------
-##Week 6 Notes
+## Week 6 Notes
 
 To get to a computer when it has a dynamic IP address that has changed, you can still use the DNS. 
 
@@ -302,7 +302,7 @@ IETF = [Internet Engineering Task Force](https://www.ietf.org/). They define the
 
 -------------------
 
-### Week 6 Notes
+### Week 7 Notes
 
 **/var/log** contains logs for just about everything. For example it will show when you've sudo'ed, etc. 
 
