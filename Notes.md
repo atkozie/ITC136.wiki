@@ -390,3 +390,13 @@ We make a variable out of the terminal command **free -mh | grep Mem:**. The com
 ----------------
 **sudo mv stats.desktop /usr/shared/applications** - this will move (**mv**) the path of the stats.desktop script file.
 
+-------------
+## Week 10 Notes
+
+Two types of scripts: those that do all their work within themselves and the existing machine environment; and those that work with user input.
+
+script syntax: if, then, elif, exit
+
+**cp /usr/local/bin/* .** - this will copy everything in /usr/local/bin directory into the _current_ working directory.
+
+
