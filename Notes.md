@@ -399,4 +399,11 @@ script syntax: if, then, elif, exit
 
 **cp /usr/local/bin/* .** - this will copy everything in /usr/local/bin directory into the _current_ working directory.
 
+adding **./** before a script to run tells terminal to run it in the current directory. Example **./example_for_loop.sh** (from the ~/Desktop/ITC136 directory on my virtual machine).
+
+**..** - means go up one level. Example **cd ../** will change to the above directory.
+
+**.** - means current level.
+
+If tests: [here](http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01.html) is a list of bash if tests.
 
