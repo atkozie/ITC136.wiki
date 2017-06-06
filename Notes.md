@@ -407,3 +407,40 @@ adding **./** before a script to run tells terminal to run it in the current dir
 
 If tests: [here](http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01.html) is a list of bash if tests.
 
+-------------
+## Week 10 Notes
+
+### Important Directories
+
+In the /home/ directory is where a bunch of common directories are located: Desktop, Videos, Music, etc. Each user will have their own /home/ directory, to lock each one down. This is generally all that needs to be backed up to prevent file loss. 
+
+Users can write files to their own home directory without additional permissions. They can also write to the /tmp/ directory.
+
+The /var/ directory stores the /log/ folder, mail, etc. Files that are semi-permanent but are constantly being manipulated. For example the printing queue.
+
+/etc/ - stores config, ssh server, other important deep system stuff. skel, passwd, ssh, shadow etc.
+
+/boot/ - stores boot-up items
+
+/bin/ - stores user binaries
+
+/sbin/ - stores system binaries
+
+/lib/ - libraries
+
+/dev/ - devices and device drivers
+
+/share/ - fonts, pics, icons etc that are used by all users across a machine.
+
+/opt/ - optional, more commonly found on Solaris machines or BSD.
+
+/usr/local/ - will have bin, lib, sbin, ssh
+
+-------
+###Finding Files
+
+To find where a binary file called ifconfig is: **whereis ifconfig**. 
+
+Some machines also have the **locate** command. It will accurately find the latest requested instance. This may _not_, however, show all instances of the file if there are multiples. 
+
+**which ifconfig** which command gives complete information, but only one output, of what is in the path. Useful because it is bounded to the current path.
