@@ -437,10 +437,12 @@ The /var/ directory stores the /log/ folder, mail, etc. Files that are semi-perm
 /usr/local/ - will have bin, lib, sbin, ssh
 
 -------
-###Finding Files
+### Finding Files
 
 To find where a binary file called ifconfig is: **whereis ifconfig**. 
 
 Some machines also have the **locate** command. It will accurately find the latest requested instance. This may _not_, however, show all instances of the file if there are multiples. 
 
 **which ifconfig** which command gives complete information, but only one output, of what is in the path. Useful because it is bounded to the current path.
+
+
