@@ -36,7 +36,7 @@ navigation: **cd** (change directory)
 
 **ps aux | grep firefox**: will search in the processes for firefox
 
-**kill 2083**: will kill process with PID of 2083
+**kill 2083**: will kill process with PID of 2083. Find the PID using **ps aux**
 
 **more**: command for paging through results one screenful at a time, with spacebar.
 
