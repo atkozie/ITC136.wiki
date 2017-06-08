@@ -80,6 +80,7 @@ in results, you can search with a **[forward slash]**. Example: **/terminal** se
 
 **cd ..** - change directory, goes up a directory
 
+**man -help** or **man man** - manual help, or a manual of the manual command.
 ----------
 
 general hierarchy of a computer:
