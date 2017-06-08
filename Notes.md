@@ -314,7 +314,7 @@ IETF = [Internet Engineering Task Force](https://www.ietf.org/). They define the
 
 ## Navigating VIM Editor
 
-**cd Desktop** -> **history >> history.desktop** -> vim **history.desktop** - this will open the history file, which shows you the last 1000 lines you've used in terminal.
+**cd Desktop** -> **history >> history.desktop** -> vim **history.desktop** - this will put the history, the last 1000 lines you've used in terminal, into a file called history.desktop. _if you use only one > symbol, it will rewrite over an existing file called history.desktop, so be careful!_
 
 ### Command Mode - starts with colon (:)
 
