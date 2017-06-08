@@ -60,6 +60,10 @@ To launch a program:
 
 **apt-get install git** - installs the git program.
 
+**last** - shows who has logged in.
+
+**top** - shows top 10 processes in order of CPU consumption.
+
 **git** - displays all the git associated terminal commands.
 
 **git clone https://github.com/atkozie/ITC236.git** - to establish and clone the repo on your local.
@@ -139,9 +143,9 @@ Open the Hyper-V and the virtual machine we made
 Search for and open Terminal
 command sudo su to run at root in terminal, enter pw when prompted
 command whoami confirms that you're operating as user root
-to run an update, command apt-get update
-to install, command apt-get install
-apt-get install kde-baseapps = installs kde user environment
+to run an update, command **apt-get update**
+to install, command **apt-get install**
+**apt-get install kde-baseapps** = installs kde user environment
 
 sudo stands for 'superuser do'
 
@@ -296,7 +300,7 @@ IETF = [Internet Engineering Task Force](https://www.ietf.org/). They define the
 
 'vim' is the text editor installed everywhere, so it's good to know. **vim** command is used to open files
 
-**cd ~** is the command to get to your home folder, no matter where you are, regardless of what the directory's name is.
+**cd ~** is the command to get to your home (root) folder, no matter where you are, regardless of what the directory's name is. Become root.
 
 **cd /etc/skel** - this is the directory used for cross-user actions.  
 
